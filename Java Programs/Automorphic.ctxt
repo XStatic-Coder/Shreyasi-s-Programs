@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Automorphic
+comment1.params=
+comment1.target=void\ getData()
+comment2.params=n
+comment2.target=boolean\ check(int)
+comment3.params=
+comment3.target=void\ list()
+comment4.params=
+comment4.target=void\ main()
+numComments=5

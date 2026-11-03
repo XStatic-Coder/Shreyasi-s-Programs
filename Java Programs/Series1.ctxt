@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Series1
+comment1.params=
+comment1.target=void\ main()
+comment1.text=double\ series(int\ x,int\ n)\r\n\ \ \ \ {\r\n\ \ \ \ \ \ \ \ double\ s1\=0,s2\=0;\r\n\ \ \ \ \ \ \ \ double\ fact\=1;\r\n\ \ \ \ \ \ \ \ for(int\ i\=1;i<\=n-1;i++)\r\n\ \ \ \ \ \ \ \ {\r\n\ \ \ \ \ \ \ \ \ \ \ \ for(int\ j\=1;j<\=i;j++)\r\n\ \ \ \ \ \ \ \ \ \ \ \ {\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ fact*\=j;\r\n\ \ \ \ \ \ \ \ \ \ \ \ }\r\n\ \ \ \ \ \ \ \ \ \ \ \ if(i%2\=\=0)//even\ sum\r\n\ \ \ \ \ \ \ \ \ \ \ \ s2+\=Math.pow(x,i)/fact;\r\n\ \ \ \ \ \ \ \ \ \ \ \ else\ if(i%2\!\=0)//odd\ sum\r\n\ \ \ \ \ \ \ \ \ \ \ \ s1+\=Math.pow(x,i)/fact;\r\n\ \ \ \ \ \ \ \ }\r\n\ \ \ \ \ \ \ \ double\ sum\=1+s2-s1;\r\n\ \ \ \ \ \ \ \ return\ sum;\r\n}
+numComments=2

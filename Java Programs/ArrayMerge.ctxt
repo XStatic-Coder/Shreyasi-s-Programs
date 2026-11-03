@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=ArrayMerge
+comment1.params=Array1\ Array2
+comment1.target=void\ merge(int[],\ int[])
+comment2.params=
+comment2.target=void\ main()
+numComments=3
